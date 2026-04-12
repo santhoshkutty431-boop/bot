@@ -1,0 +1,16 @@
+{
+  "name": "discord-prefix-bot",
+  "version": "1.0.0",
+  "description": "Discord.js v14 prefix bot with button panel and auto DM system",
+  "private": true,
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.21.0"
+  }
+}
