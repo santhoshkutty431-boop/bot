@@ -14,4 +14,4 @@ This project is ready to upload to GitHub and deploy on Railway/Koyeb.
 2. Replace:
 
 ```js
-const TOKEN = "PASTE_YOUR_BOT_TOKEN_HERE";
+const TOKEN = "MTQ5MjU5MjU2ODkxMzg4NzM5NA.GmY1Ee.SYYHIdumlTasDD0pH8-gOcJnw7GUujby1Gf6Iw
